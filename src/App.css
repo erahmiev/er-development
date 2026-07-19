@@ -1,0 +1,202 @@
+.App {
+  text-align: center;
+}
+
+/* @media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+} */
+
+.section-title {
+  color: #333;
+}
+
+.navbar {
+  margin-top: 10px;
+  /* background-color: #fff5f5; */
+}
+
+.navbar-list {
+  color: #333;
+  margin-top: 1px;
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 3.2rem;
+}
+
+.section-hero {
+  background-color: #e7f5ff;
+  padding: 4.8rem 0 9.6rem 0;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6.6rem;
+  align-items: center;
+}
+
+.hero-title {
+  margin-left: 20%;
+}
+
+.hero-description {
+  margin-left: 20%;
+}
+
+.hero-image {
+  width: 80%;
+  margin-bottom: 60px;
+}
+
+.aboutus {
+  background-color: #fff5f5;
+  /* font-size: 1.8rem; */
+  line-height: 1.8;
+}
+
+.title-mg-20 {
+  margin-left: 20%;
+}
+
+.about-us-text {
+  width: 70%;
+}
+
+.services-title {
+  margin-top: 20px;
+}
+
+.card {
+  box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.075);
+  border-radius: 11px;
+  overflow: hidden;
+  transition: all 0.4s;
+}
+
+.cloud-card {
+  width: 100%;
+}
+
+.card-content {
+  padding: 3.2rem 2.4rem 2.4rem 2.4rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  color: #333;
+  border-radius: 100px;
+  font-weight: 600;
+}
+
+.tag-static-websites {
+  background-color: #fff5f5;
+}
+
+.service-attributes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.service-attribute {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: start;
+  gap: 1.6rem;
+}
+
+.contact {
+  background-color: #fff5f5;
+}
+
+.contact-options {
+  list-style-type: none;
+}
+
+.contact-option {
+  border: 1px solid #343a40;
+  border-radius: 10px;
+  padding: 0.5rem;
+  width: 40%;
+  height: auto;
+  background-color: #e7f5ff;
+  margin-bottom: 10px;
+}
+
+.contact-icon {
+  margin-left: 1rem;
+  margin-top: 1rem;
+  height: 20px;
+  width: auto;
+}
+
+.contact-title {
+  text-align: left;
+}
+
+.contact-option-text {
+  width: 20rem;
+}
+
+/* GENERAL  */
+
+.mg-bt-15 {
+  margin-bottom: 15px;
+}
+
+.mg-20 {
+  margin: 40px;
+}
+
+.container {
+  /* 1140px */
+  max-width: 120rem;
+  padding: 0 14rem;
+  margin: 0 auto;
+}
+
+.grid-2-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid {
+  display: grid;
+  column-gap: 6.4rem;
+  row-gap: 9.6rem;
+
+  /* margin-bottom: 9.6rem; */
+}
+
+.empty-space-non-blue {
+  height: 40px;
+  background-color: #fff5f5;
+}
+
+.empty-space-blue {
+  height: 40px;
+  background-color: #e7f5ff;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* @keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
